@@ -20,6 +20,8 @@ NUS, NTU, DTU CS&E, EMECS
 
 == Career paths
 
+
+
 - Backend / distributed systems
 - Systems programming
 - Embedded/IoT/robotics
@@ -43,6 +45,8 @@ NUS, NTU, DTU CS&E, EMECS
 - FreelanceVN — Vietnamese freelance marketplace, including programming.
 - GigHit — connects freelancers directly with clients; payments are handled
 - Vlance — Vietnamese freelance marketplace.
+- Fastlance
+- Vietgigs
 
 == Vietnamese tech job boards
 

@@ -8,22 +8,23 @@ tags: []
 
 ## Homelabbing
 
-- Konfigkoll
-    - Fish
+- Fest
     - Qutebrowser
-    - Syncthing, KeepassXC
-    - Niri, Noctalia
 
 - HTMX, C++, Rust: Web server for Tailscale
 
 ## Entertainment
 
 - Canon EOS R50
-- Canon ZV-1
+- Sony ZV-1
 - Any acoustic guitar
 - Sewing: Socks, cargo pants, cargo shorts, T-shirts, field jackets
 - GameSir Nova 2 Lite
 - Pokemon TCG cardistry
+- Reaper DAW music making
+- Tanchjim Zero
+- Tanchjim Bunny
+- Oneplus 13T/Ace 5
 
 ## Studying
 
@@ -37,11 +38,13 @@ tags: []
 
 - Google Developer Account
 - Freelancing
+- Polish portfolio website
+- Invest in E1VFVN30 (core) and VCBF-TBF (ballast) and FUEVFVND (diamond tilt)
 
 ## Projects
 
 - [Optical Computer](wsm081q1.md)
-
+- Design a sewing PCB
 - Rustlings exercises
     - Rust
 - LoiMon (Supabase as Backend)
@@ -54,6 +57,5 @@ tags: []
     - Rust
 - UltraCam - Use OpenCV to suggest composition styles when taking photos
     - Kotlin
-- Sojua - Bevy-based game
-    - Rust
-    - Bevy
+- Noritivity
+    - Integrate Groq AI for essay grading

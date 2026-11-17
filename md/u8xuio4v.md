@@ -6,44 +6,59 @@ tags: [root, index]
 
 # Index
 
-## W minus 0
+## [Backlog](td7kggh8.md)
+## [Gear](x6qdf0sb.md)
 
-- Hang out with NEC
-- GoGame
-    - Capture animation
-    - Avatar customization
-    - Finish AI declaration
-    - Team color selection
-    - Customized board
-- Watch Loki S1 E2-6
-- Revise for motorbike exam
+## W minus 0 (16/11 - 22/11)
 
-## W minus 1
 
-- Slapjam: Implement a game in C++, in conjunction with the Modern C++ book
-- Revise for mid terms
-- Check the Tet holiday dates and book Quang Tri ticket
-* Motorbike exam
+- Read 1984, The Selfish Gene
+- Finish Effective Modern C++
+    - Start learning CTF on OverTheWire
+- Thao Cam Vien
 
-- Watch Loki S2 E1-3
+## W minus 1 (23/11 - 29/11)
 
-## W minus 2
+- Review Lewis' project roadmap
+- Wish her a happy birthday
+- Cong vien Sang tao
 
-* Mid terms...
+## W minus 2 (30/11 - 6/12)
 
-## W minus 3
+- Polish the Portfolio site up to the point where everything is stored in \$lib
+- Set up https://github.com/emad-elsaid/fest
+
+## W minus 3 (7/11 - 13/12)
+
+
+## W minus 4 (14/11 - 20/12)
 
 - Find a book on proofwriting and rigorous math
-- Go further with C++ for GitHub Game Off
-- Start learning ML on Kaggle
-- Start learning CTF on OverTheWire
+- Review for finals
 
-- Watch Loki S2 E4-6
-- Watch Paddington and Ted
+## W minus 5 (21/11 - 27/12)
 
-## [Backlog](td7kggh8.md)
+- Watch Doomsday
+- Merry Xmas!
+- Finals
 
+## W minus 6 (28/11 - 03/01)
 
+- Finals week 2
+
+## W minus 7 (04/01 - 10/01)
+
+- Learn Mandarin
+
+## W minus 8 (11/01 - 17/01)
+
+- Farm prototype
+
+## W minus 9 (18/01 - 24/01)
+
+## W minus 10 (25/01 - 31/01)
+
+- TET HOLIDAY
 
 
 
@@ -76,3 +91,14 @@ tags: [root, index]
 [High School](akv8gozh.md)
 
 [Drawing In This Repo](9qpx6l55.md)
+
+- GoGame
+    - Finish AI declaration
+        * https://claude.ai/chat/753ac62d-4844-4578-b0ad-40376b8cf610
+        * https://claude.ai/chat/c19a15d1-fe95-4263-8447-6c54b633ec97
+        * https://elevenlabs.io/app/creative-agent/chats/iwMDCcOq9bUPgPbwLYWt
+        * https://chatgpt.com/g/g-p-6ad8bae4071c8191aa3709cbdb2650bd-gogame/c/6acdfafc-18a0-83ec-b438-3087bebb7204
+
+        - https://chatgpt.com/g/g-p-6ad8bae4071c8191aa3709cbdb2650bd-gogame/c/6ad0f777-481c-83ec-af63-993ac3089f9f
+        - https://chatgpt.com/g/g-p-6ad8bae4071c8191aa3709cbdb2650bd-gogame/c/6acce6fc-4520-83ec-89b4-db20ae5315ac
+        - https://chat.deepseek.com/a/chat/s/5e015d00-ed8c-4ff0-a541-435cca3e32fb
