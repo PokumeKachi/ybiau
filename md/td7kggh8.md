@@ -28,8 +28,16 @@ tags: []
 
 ## Studying
 
+- If I had to choose one label for your long-term direction, I'd choose robotics engineer, with a mechatronics specialization and strong systems-engineering skills.
+
 - Math: Calculus Early Trans
 - Physics: Fundamentals of Physics
+- Classical Mechanics — John R. Taylor
+Electronics	The Art of Electronics — Horowitz and Hill
+Computer architecture	Computer Organization and Design — Patterson and Hennessy
+Embedded systems	Making Embedded Systems — Elecia White
+Robotics	Modern Robotics — Lynch and Park
+Control theory	Feedback Systems — Åström and Murray
 - CS:
 - [Olympics](6xipq0z1.md)
 - [Books](t6yzl9ut.md)
@@ -37,9 +45,20 @@ tags: []
 ## Gigs
 
 - Google Developer Account
+    - UltraCam - Use OpenCV to suggest composition styles when taking photos
+        - Kotlin
+    - Noritivity
+        - Dioxus (Web + Android interop)
+        - Integrate Groq AI for essay grading
 - Freelancing
 - Polish portfolio website
 - Invest in E1VFVN30 (core) and VCBF-TBF (ballast) and FUEVFVND (diamond tilt)
+
+## Certifications
+
+- DVA-C02
+- SAA-C03
+- Linux CKA
 
 ## Projects
 
@@ -55,7 +74,3 @@ tags: []
     - LLVM
 - Smithay Wayland window manager
     - Rust
-- UltraCam - Use OpenCV to suggest composition styles when taking photos
-    - Kotlin
-- Noritivity
-    - Integrate Groq AI for essay grading
