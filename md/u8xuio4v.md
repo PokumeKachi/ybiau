@@ -4,6 +4,8 @@ date: 2026-03-09 07:37:58
 tags: [root, index]
 ---
 
+- [Sysadmin](6wsa25t5.md)
+
 # Index
 
 ## [Backlog](td7kggh8.md)
@@ -13,18 +15,15 @@ tags: [root, index]
 
 - OTOMOTO every night
 
+- Set up Noritivity
+    - .id.vn free ip
+    - VPSSieuToc
+    - Inet
+
 - Review Lewis' project roadmap
 - Buy eyedrops
 - Sort the bags out
 - Sort GitHub projects
-- Blender: SketchFab, ArtStation
-- Reaper: SoundCloud, BandCamp, YouTube
-- FreeCad: FreeCad Forum, Cults3d, Thingiverse, Printables, GrabCAD
-- Set up Noritivity
-    - .id.vn free ip
-    - BNix
-    - VPSSieuToc
-    - AZDigi
 
 ## W minus 1 (7/12 - 13/12)
 

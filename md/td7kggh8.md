@@ -25,6 +25,9 @@ tags: []
 - Tanchjim Zero
 - Tanchjim Bunny
 - Oneplus 13T/Ace 5
+- Blender: SketchFab, ArtStation
+- Reaper: SoundCloud, BandCamp, YouTube
+- FreeCad: FreeCad Forum, Cults3d, Thingiverse, Printables, GrabCAD
 
 ## Studying
 
