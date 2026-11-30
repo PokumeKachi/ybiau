@@ -9,69 +9,67 @@ tags: [root, index]
 ## [Backlog](td7kggh8.md)
 ## [Gear](x6qdf0sb.md)
 
-
-## W minus 0 (23/11 - 29/11)
+## W minus 0 (30/11 - 6/12)
 
 - OTOMOTO every night
 
-- Buy eyedrops
-
-- Read 1984
-
-- Review university roadmap (Mechatronics, Robotics, and Mandarin)
-- Sort the bags out
 - Review Lewis' project roadmap
-
-- Wish her a happy birthday
-- Thao Cam Vien
-- Cong vien Sang tao
-
-## W minus 1 (30/11 - 6/12)
-
-- OTOMOTO every night
-
-- Finish Effective Modern C++
-    - Start learning CTF on OverTheWire
-- Read The Selfish Gene
-- Set up https://github.com/emad-elsaid/fest
-- Learn Regex for effective Neovim usage
+- Buy eyedrops
+- Sort the bags out
+- Sort GitHub projects
+- Blender: SketchFab, ArtStation
+- Reaper: SoundCloud, BandCamp, YouTube
+- FreeCad: FreeCad Forum, Cults3d, Thingiverse, Printables, GrabCAD
 - Set up Noritivity
+    - .id.vn free ip
     - BNix
     - VPSSieuToc
     - AZDigi
 
-## W minus 2 (7/12 - 13/12)
+## W minus 1 (7/12 - 13/12)
 
 - OTOMOTO every night
-- GoGame and CM102 presentation
+- **GoGame and CM102 presentation**
+- Cong vien Sang tao
+- Finish Effective Modern C++
+    - Start learning CTF on OverTheWire
 
-## W minus 3 (14/12 - 20/12)
+## W minus 2 (14/12 - 20/12)
 
+- OTOMOTO every night
 - Find a book on proofwriting and rigorous math
+- Read The Selfish Gene
+- Read 1984
 - Review for finals
 
-## W minus 4 (21/12 - 27/12)
+## W minus 3 (21/12 - 27/12)
 
 - Watch Doomsday
 - Merry Xmas!
-- Finals
+- OTOMOTO is no more more...
+- Finals (MTH, CS)
 
-## W minus 5 (28/12 - 03/01)
+## W minus 4 (28/12 - 03/01)
 
-- Finals week 2
+- Finals week 2 (PH, right on Monday)
+- Thao Cam Vien (Dec 30?)
 
-## W minus 6 (04/01 - 10/01)
+## W minus 5 (04/01 - 10/01)
 
+- Set up https://github.com/emad-elsaid/fest
+    - Setup aichat, docker hosting
+    - Learn Regex for effective Neovim usage
 - Learn Mandarin
-- Lap trinh xay dung (inspired by Uncle Trut.)
+- Review university roadmap (Mechatronics, Robotics, and Mandarin)
+    - Lap trinh xay dung (inspired by Uncle Trut.)
 
-## W minus 7 (11/01 - 17/01)
+## W minus 6 (11/01 - 17/01)
 
 - Farm prototype
 
-## W minus 8 (18/01 - 24/01)
+## W minus 7 (18/01 - 24/01)
 
-## W minus 9 (25/01 - 31/01)
+## W minus 8 (25/01 - 31/01)
 
 - TET HOLIDAY
 

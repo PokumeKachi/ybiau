@@ -52,7 +52,7 @@ Control theory	Feedback Systems — Åström and Murray
         - Integrate Groq AI for essay grading
 - Freelancing
 - Polish portfolio website
-- Invest in E1VFVN30 (core) and VCBF-TBF (ballast) and FUEVFVND (diamond tilt)
+- Invest 70% VWRA / 20% FUEVN100 / 10% VCBF-FIF
 
 ## Certifications
 
@@ -72,5 +72,5 @@ Control theory	Feedback Systems — Åström and Murray
     - Torrenting
 - Lua-Rust hybrid programming language
     - LLVM
-- Smithay Wayland window manager
-    - Rust
+- Wlroots Wayland window manager
+    - C++
