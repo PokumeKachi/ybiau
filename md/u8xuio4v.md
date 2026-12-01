@@ -5,6 +5,7 @@ tags: [root, index]
 ---
 
 - [Sysadmin](6wsa25t5.md)
+- [Weird quirk about Fish](1wkbcpp5.md)
 
 # Index
 
