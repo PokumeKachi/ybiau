@@ -6,6 +6,8 @@ tags: [root, index]
 
 - [Sysadmin](6wsa25t5.md)
 - [Weird quirk about Fish](1wkbcpp5.md)
+- [IELTS essay grading with AI](t49q13jv.md)
+- [OTOMOTO](krmclelt.md)
 
 # Index
 
@@ -17,30 +19,31 @@ tags: [root, index]
 - OTOMOTO every night
 
 - Set up Noritivity
-    - .id.vn free ip
     - VPSSieuToc
     - Inet
+    - FPT AI Factory
 
-- Review Lewis' project roadmap
 - Buy eyedrops
 - Sort the bags out
 - Sort GitHub projects
 
 ## W minus 1 (7/12 - 13/12)
 
-- OTOMOTO every night
+- OTOMOTO for almost the last nights...
 - **GoGame and CM102 presentation**
 - Cong vien Sang tao
+- Find a book on proofwriting and rigorous math
 - Finish Effective Modern C++
     - Start learning CTF on OverTheWire
 
 ## W minus 2 (14/12 - 20/12)
 
-- OTOMOTO every night
-- Find a book on proofwriting and rigorous math
+- OTOMOTO for the actual last nights!
 - Read The Selfish Gene
 - Read 1984
+- Review Lewis' project roadmap
 - Review for finals
+    - Review goat Dinh Anh's resources
 
 ## W minus 3 (21/12 - 27/12)
 
@@ -48,11 +51,14 @@ tags: [root, index]
 - Merry Xmas!
 - OTOMOTO is no more more...
 - Finals (MTH, CS)
+- Setup VPS: Noritivity, LoiMon
 
 ## W minus 4 (28/12 - 03/01)
 
 - Finals week 2 (PH, right on Monday)
 - Thao Cam Vien (Dec 30?)
+- Acquire id.vn domain
+- Finalize VPS for set up
 
 ## W minus 5 (04/01 - 10/01)
 

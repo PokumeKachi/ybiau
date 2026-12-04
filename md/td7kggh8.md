@@ -6,6 +6,31 @@ tags: []
 
 # Backlog
 
+## Projects
+
+- https://github.com/the-programmers-hangout/programming-resources/blob/master/ideas.md
+- [Optical Computer](wsm081q1.md)
+- Design a sewing PCB
+- Rust, SystemVerilog, WGSL, Web (HTML/CSS/TS), SQL
+- Rustlings exercises
+    - Rust
+- LoiMon
+    - Axum
+    - Torrenting
+- Wlroots Wayland window manager
+    - C++
+
+## Gigs
+
+- Google Developer Account
+    - UltraCam - Use OpenCV to suggest composition styles when taking photos
+        - Kotlin
+    - Noritivity
+        - Dioxus (Web + Android interop)
+        - Integrate Groq AI for essay grading
+- Freelancing
+- Invest 70% VWRA / 10% FUEVN100 / 10% VFF / 10% Bank deposits
+
 ## Homelabbing
 
 - Fest
@@ -34,46 +59,35 @@ tags: []
 - If I had to choose one label for your long-term direction, I'd choose robotics engineer, with a mechatronics specialization and strong systems-engineering skills.
 
 - Math: Calculus Early Trans
+    - Book of Proof — Richard Hammack
+    - 1. How to Solve It — George Pólya
+    - How to Prove It — Daniel Velleman
+    - 1. What Is Mathematics? — Courant & Robbins
+    - 1. Mathematics for Computer Science — Lehman, Leighton & Meyer
+    - 2. Concrete Mathematics — Graham, Knuth & Patashnik
+    - 4. Calculus — Michael Spivak
+    - 5. Introduction to Probability — Blitzstein & Hwang
+    - Understanding Analysis — Stephen Abbott
+    - Introduction to Linear Algebra — Gilbert Strang
 - Physics: Fundamentals of Physics
-- Classical Mechanics — John R. Taylor
-Electronics	The Art of Electronics — Horowitz and Hill
-Computer architecture	Computer Organization and Design — Patterson and Hennessy
-Embedded systems	Making Embedded Systems — Elecia White
-Robotics	Modern Robotics — Lynch and Park
-Control theory	Feedback Systems — Åström and Murray
+    - Classical Mechanics — John R. Taylor
+    Electronics	The Art of Electronics — Horowitz and Hill
+    - 1. Practical Electronics for Inventors — Paul Scherz & Simon Monk
+    - 3. Fundamentals of Electric Circuits — Alexander & Sadiku
+    - 4. Microelectronic Circuits — Sedra & Smith
+    - 5. Digital Design and Computer Architecture — Harris & Harris
+    - Introduction to Electrodynamics — David J. Griffiths
+    Computer architecture	Computer Organization and Design — Patterson and Hennessy
+    Embedded systems	Making Embedded Systems — Elecia White
+    Robotics	Modern Robotics — Lynch and Park
+    Control theory	Feedback Systems — Åström and Murray
 - CS:
-- [Olympics](6xipq0z1.md)
-- [Books](t6yzl9ut.md)
-
-## Gigs
-
-- Google Developer Account
-    - UltraCam - Use OpenCV to suggest composition styles when taking photos
-        - Kotlin
-    - Noritivity
-        - Dioxus (Web + Android interop)
-        - Integrate Groq AI for essay grading
-- Freelancing
-- Polish portfolio website
-- Invest 70% VWRA / 20% FUEVN100 / 10% VCBF-FIF
+    - [Olympics](6xipq0z1.md)
+    - [Books](t6yzl9ut.md)
 
 ## Certifications
 
 - DVA-C02
 - SAA-C03
 - Linux CKA
-
-## Projects
-
-- [Optical Computer](wsm081q1.md)
-- Design a sewing PCB
-- Rustlings exercises
-    - Rust
-- LoiMon (Supabase as Backend)
-    - SvelteKit
-    - Rust
-    - Torrenting
-- Lua-Rust hybrid programming language
-    - LLVM
-- Wlroots Wayland window manager
-    - C++
+- HSK
