@@ -8,17 +8,16 @@ tags: []
 
 ## Cargo pants
 
-- Keys
+- Utility keychain
     - Convenience knife
     - Convenience retractable ruler
     - USB flash drive
-- Phone
-- Zipped Wallet
-    - Money
-    - Pokemon cards: 3
-    - Student card
+    - Decorations
+- Identity keychain
     - Debit card
-    - Citizen ID card
+    - Student card
+    - House keys
+- Phone
 
 ## Yuzi backpack
 
@@ -45,6 +44,11 @@ tags: []
         - USB PD charger set
         - Flexio calculator
         - Portable SSD
+    - Zipped Wallet
+        - Money
+        - Pokemon cards
+        - Student card
+        - Citizen ID card
 - Front pouch
     - Convenience facemasks
 

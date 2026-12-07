@@ -23,7 +23,6 @@ tags: [root, index]
     - Inet
     - FPT AI Factory
 
-- Buy eyedrops
 - Sort the bags out
 - Sort GitHub projects
 
