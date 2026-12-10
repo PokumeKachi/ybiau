@@ -5,37 +5,23 @@ tags: [root, index]
 ---
 
 - [Sysadmin](6wsa25t5.md)
-- [Weird quirk about Fish](1wkbcpp5.md)
 - [IELTS essay grading with AI](t49q13jv.md)
 - [OTOMOTO](krmclelt.md)
+- [Yearbook photo database hosting](ntpguoj0.md)
 
 # Index
 
 ## [Backlog](td7kggh8.md)
 ## [Gear](x6qdf0sb.md)
 
-## W minus 0 (30/11 - 6/12)
-
-- OTOMOTO every night
-
-- Set up Noritivity
-    - VPSSieuToc
-    - Inet
-    - FPT AI Factory
+## W minus 0 (7/12 - 13/12)
 
 - Sort the bags out
-- Sort GitHub projects
-
-## W minus 1 (7/12 - 13/12)
 
 - OTOMOTO for almost the last nights...
-- **GoGame and CM102 presentation**
-- Cong vien Sang tao
 - Find a book on proofwriting and rigorous math
-- Finish Effective Modern C++
-    - Start learning CTF on OverTheWire
 
-## W minus 2 (14/12 - 20/12)
+## W minus 1 (14/12 - 20/12)
 
 - OTOMOTO for the actual last nights!
 - Read The Selfish Gene
@@ -44,37 +30,50 @@ tags: [root, index]
 - Review for finals
     - Review goat Dinh Anh's resources
 
-## W minus 3 (21/12 - 27/12)
+## W minus 2 (21/12 - 27/12) *Merry Xmas*
 
 - Watch Doomsday
-- Merry Xmas!
-- OTOMOTO is no more more...
-- Finals (MTH, CS)
-- Setup VPS: Noritivity, LoiMon
+- **OTOMOTO exam**
+- **Finals (MTH, CS)**
+- **Go Game presentation**
+- Set up Noritivity, LoiMon, VuaKyYeu AIO VPS
+    - VPSSieuToc
+    - Inet
+    - FPT AI Factory
 
-## W minus 4 (28/12 - 03/01)
+## W minus 3 (28/12 - 03/01)
 
-- Finals week 2 (PH, right on Monday)
+- **Finals week 2 (PH, right on Monday)**
+    - Energy in a system
+    - Conservation of Energy
+    - Linear momentum
+    - Rigid object
+    - Ideal gas law
+    - Internal energy: Work and Heat
 - Thao Cam Vien (Dec 30?)
 - Acquire id.vn domain
 - Finalize VPS for set up
+- Finish Effective Modern C++
+    - Start learning CTF on OverTheWire
 
-## W minus 5 (04/01 - 10/01)
+## W minus 4 (04/01 - 10/01)
 
+- Sort GitHub projects
 - Set up https://github.com/emad-elsaid/fest
     - Setup aichat, docker hosting
     - Learn Regex for effective Neovim usage
 - Learn Mandarin
 - Review university roadmap (Mechatronics, Robotics, and Mandarin)
     - Lap trinh xay dung (inspired by Uncle Trut.)
+- Cong vien Sang tao
 
-## W minus 6 (11/01 - 17/01)
+## W minus 5 (11/01 - 17/01)
 
 - Farm prototype
 
-## W minus 7 (18/01 - 24/01)
+## W minus 6 (18/01 - 24/01)
 
-## W minus 8 (25/01 - 31/01)
+## W minus 7 (25/01 - 31/01)
 
 - TET HOLIDAY
 
